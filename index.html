@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GOMYCODE — Mini Todo App</title>
+  <meta name="description" content="Simple Todo app built for GOMYCODE mini project." />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="logo">GC</div>
+      <div>
+        <h1>GOMYCODE Mini — Todo App</h1>
+        <p class="lead">Lightweight task tracker — add, edit, complete, delete. Saves to your browser.</p>
+      </div>
+    </header>
+
+    <section class="card" aria-labelledby="app-title">
+      <div class="input-row">
+        <input id="newTask" type="text" placeholder="Add a new task and press Enter or click Add" aria-label="Task description">
+        <button id="addBtn">Add</button>
+      </div>
+
+      <div class="controls">
+        <div class="filters" role="tablist" aria-label="Filters">
+          <button role="tab" data-filter="all" class="active" aria-selected="true">All</button>
+          <button role="tab" data-filter="active" aria-selected="false">Active</button>
+          <button role="tab" data-filter="completed" aria-selected="false">Completed</button>
+        </div>
+        <div class="small tip">Tip: Double-click a task to edit</div>
+      </div>
+
+      <ul id="tasksList" class="tasks" aria-live="polite"></ul>
+
+      <div id="emptyState" class="empty" hidden>
+        No tasks yet — add your first task above 🎉
+      </div>
+
+      <footer>
+        <div id="count" class="small">0 tasks</div>
+        <div class="actions">
+          <button id="clearCompleted" class="small icon" title="Clear completed">Clear</button>
+          <button id="exportBtn" class="small icon" title="Export tasks">Export</button>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
